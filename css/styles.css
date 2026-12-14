@@ -236,6 +236,19 @@ img { max-width: 100%; display: block; }
   justify-content: center;
 }
 
+a.paper-card {
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+a.paper-card:hover { background: #c8c8c8; }
+.paper-journal {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  font-style: italic;
+  color: #555;
+}
+
 .paper-figures {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
